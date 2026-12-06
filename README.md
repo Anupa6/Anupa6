@@ -1,19 +1,24 @@
-## Hi there 👋
+# Hi, I'm Anupa 👋
 
-<!--
-**Anupa6/Anupa6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+3rd-year CSIT student learning new skills by building small projects, mostly with React.
 
-Here are some ideas to get you started:
+## What I'm up to
+- Learning React and JavaScript by building small projects
+- Building full-stack web apps for real local problems in Nepal, with AI tools as part of how I design, code and ship
+- Studying DBMS, Linux and cybersecurity basics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Languages & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=react,js,html,css,py,git,github,mysql,linux" alt="skills" />
+</p>
+
+React · JavaScript · HTML/CSS · Python (basic) · Git/GitHub · SQL/DBMS · Linux (basics) · Cybersecurity fundamentals
+
+## How to reach me
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/puuuuuuuuupss)
+[![Discord](https://img.shields.io/badge/Discord-psyche__30317-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1459444848200253659)
+
+## My contribution snake
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anupa6/Anupa6/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Anupa6/Anupa6/output/github-snake.svg" />
