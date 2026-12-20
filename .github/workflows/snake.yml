@@ -16,12 +16,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-snake.svg?color_snake=#8250df&color_dots=#ebedf0,#e0d4f7,#c2a8ee,#a07be0,#8250df
-            dist/github-snake-dark.svg?color_snake=#b392f0&color_dots=#161b22,#3b2a6b,#5b3fa8,#7a56d4,#a98cf0
+      - uses: actions/checkout@v4
+      - run: python3 scripts/snake.py "${{ github.repository_owner }}" dist/github-snake-dark.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      # The light file name is kept so older links still work.
+      - run: cp dist/github-snake-dark.svg dist/github-snake.svg
       - uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
