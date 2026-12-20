@@ -1,9 +1,11 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Hi, I'm Anupa. 3rd-year CSIT student building small projects, mostly with React." />
+  <img src="assets/header.svg" width="100%" alt="Hi, I'm Anupa. 3rd-year CSIT student building with React, surrounded by planets and aliens." />
 </p>
 
 <p align="center">
-  <a href="https://instagram.com/puuuuuuuuupss"><img src="https://img.shields.io/badge/%40puuuuuuuuupss-6d28d9?style=for-the-badge&logo=instagram&logoColor=white&labelColor=1e1b4b" alt="Instagram" /></a>
+  <a href="https://anupa6.github.io/habit-tracker/"><img src="https://img.shields.io/badge/%F0%9F%9B%B8_My_Website-7c3aed?style=for-the-badge&labelColor=1e1b4b" alt="My website" /></a>
+  <a href="https://www.linkedin.com/in/anupa-poudel-913188371/"><img src="https://img.shields.io/badge/in_LinkedIn-2563eb?style=for-the-badge&labelColor=1e1b4b" alt="LinkedIn" /></a>
+  <a href="https://instagram.com/puuuuuuuuupss"><img src="https://img.shields.io/badge/%40puuuuuuuuupss-a21caf?style=for-the-badge&logo=instagram&logoColor=white&labelColor=1e1b4b" alt="Instagram" /></a>
   <a href="https://discord.com/users/1459444848200253659"><img src="https://img.shields.io/badge/psyche__30317-4338ca?style=for-the-badge&logo=discord&logoColor=white&labelColor=1e1b4b" alt="Discord" /></a>
 </p>
 
@@ -29,4 +31,8 @@
 ## 🐍 Space snake vs. my contributions
 <p align="center">
   <img src="https://raw.githubusercontent.com/Anupa6/Anupa6/output/github-snake-dark.svg" width="100%" alt="Animated snake eating my contribution graph" />
+</p>
+
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="Friendly aliens saying goodbye" />
 </p>
