@@ -9,7 +9,7 @@
 
 ## 👽 What I'm up to
 - 🌱 Learning **React** and **JavaScript** by building small projects
-- 🇳🇵 Building full-stack web apps for real local problems in Nepal, with AI tools as part of how I design, code and ship
+-  Building full-stack web apps for real local problems in Nepal, with AI tools as part of how I design, code and ship
 - 🛡️ Studying **DBMS**, **Linux** and **cybersecurity** basics
 
 ## 🪐 Languages & Tools
