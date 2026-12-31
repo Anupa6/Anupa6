@@ -25,6 +25,13 @@
   React · JavaScript · HTML/CSS · Python (basic) · Git/GitHub · SQL/DBMS · Linux (basics) · Cybersecurity fundamentals
 </p>
 
+## 🚀 Featured project
+<p align="center">
+  <a href="https://anupa6.github.io/hisab/"><img src="assets/hisab.png" width="320" alt="Hisab: split shared costs between roommates in Nepali rupees" /></a>
+</p>
+
+**[Hisab](https://github.com/Anupa6/hisab)** splits shared costs between roommates in Nepali rupees and shows exactly who pays whom. Built with React and Vite, exact paisa arithmetic, tested logic, and Nepali digit grouping (`Rs 12,34,567.00`). [Try it live](https://anupa6.github.io/hisab/).
+
 ## 🐍 Space snake vs. my contributions
 <p align="center">
   <img src="https://raw.githubusercontent.com/Anupa6/Anupa6/output/github-snake-dark.svg" width="100%" alt="Animated snake eating my contribution graph" />
