@@ -17,7 +17,7 @@ COLS_PAD, TOP, LEFT = 3, 54, 24
 STEP = 0.11                      # seconds per cell
 START_LEN, MAX_LEN = 5, 18
 EMPTY = "#0f2a30"
-LEVELS = [EMPTY, "#115e59", "#0d9488", "#4ade80", "#f472b6"]
+LEVELS = [EMPTY, "#115e59", "#0d9488", "#a78bfa", "#f472b6"]
 
 
 def get(url, data=None, headers=None):
@@ -177,7 +177,7 @@ def render(user, days):
 
     head = ('<g class="h"><g class="d">'
             '<path d="M13 6h5l3-2.5M18 6l3 2.5" fill="none" stroke="#fb7185" stroke-width="1.3" class="t"/>'
-            '<rect x="-1" y="-1" width="15" height="14" rx="6" fill="#86efac"/>'
+            '<rect x="-1" y="-1" width="15" height="14" rx="6" fill="#c4b5fd"/>'
             '<circle cx="9" cy="3" r="2.3" fill="#fff"/><circle cx="9" cy="9" r="2.3" fill="#fff"/>'
             '<circle cx="9.8" cy="3" r="1.2" fill="#0b0c24"/><circle cx="9.8" cy="9" r="1.2" fill="#0b0c24"/>'
             '</g></g>')
