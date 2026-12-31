@@ -16,8 +16,8 @@ PITCH = CELL + GAP
 COLS_PAD, TOP, LEFT = 3, 54, 24
 STEP = 0.11                      # seconds per cell
 START_LEN, MAX_LEN = 5, 18
-EMPTY = "#0f2a30"
-LEVELS = [EMPTY, "#115e59", "#0d9488", "#a78bfa", "#f472b6"]
+EMPTY = "#141a3d"
+LEVELS = [EMPTY, "#312e81", "#4f46e5", "#a78bfa", "#f472b6"]
 
 
 def get(url, data=None, headers=None):
@@ -168,7 +168,7 @@ def render(user, days):
         t = i / (MAX_LEN - 1)
         size = CELL - 4 * t
         rect = (f'<rect x="{(CELL - size) / 2:.2f}" y="{(CELL - size) / 2:.2f}" width="{size:.2f}" '
-                f'height="{size:.2f}" rx="{size / 3:.2f}" fill="{mix("#f472b6", "#2dd4bf", t)}"')
+                f'height="{size:.2f}" rx="{size / 3:.2f}" fill="{mix("#f472b6", "#818cf8", t)}"')
         if meal >= 0:
             rect += f' style="animation:g{i} {total:.2f}s step-end infinite"'
             css.append(f"@keyframes g{i}{{0%{{opacity:0}}{pct(meals[meal])}{{opacity:1}}}}")
@@ -202,16 +202,16 @@ def render(user, days):
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" width="{width}" height="{height}">
 <title>Snake eating {user}'s contribution graph</title>
-<style>.m{{font:11px 'Segoe UI',Ubuntu,sans-serif;fill:#7fb5b0}}{"".join(css)}</style>
+<style>.m{{font:11px 'Segoe UI',Ubuntu,sans-serif;fill:#a5b4fc}}{"".join(css)}</style>
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#04141c"/><stop offset="1" stop-color="#0a3a3a"/></linearGradient>
-<linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050b24"/><stop offset="1" stop-color="#1b1250"/></linearGradient>
+<linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#818cf8"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
 <filter id="glow" filterUnits="userSpaceOnUse" x="0" y="0" width="{width}" height="{height}"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 <clipPath id="card"><rect width="{width}" height="{height}" rx="14"/></clipPath>
 </defs>
 <g clip-path="url(#card)">
 <rect width="{width}" height="{height}" fill="url(#bg)"/>
-<text x="{LEFT}" y="24" style="font:600 14px 'Segoe UI',Ubuntu,sans-serif;fill:#ccfbf1">Contribution snake</text>
+<text x="{LEFT}" y="24" style="font:600 14px 'Segoe UI',Ubuntu,sans-serif;fill:#e0e7ff">Contribution snake</text>
 {"".join(months)}
 {"".join(boxes)}
 {"".join(pops)}
@@ -219,7 +219,7 @@ def render(user, days):
 <rect x="{LEFT}" y="{height - 18}" width="{bar}" height="4" rx="2" fill="{EMPTY}"/>
 <rect class="bar" x="{LEFT}" y="{height - 18}" width="{bar}" height="4" rx="2" fill="url(#bar)"/>
 </g>
-<rect x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="14" fill="none" stroke="#0d9488"/>
+<rect x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="14" fill="none" stroke="#6366f1"/>
 </svg>
 '''
 
